@@ -1,1 +1,1 @@
-Welcome to the web32-BooMap wiki!
+[원본 저장소 위키](https://github.com/boostcampwm-2024/web32-BooMap/wiki)
